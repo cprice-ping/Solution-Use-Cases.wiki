@@ -2,6 +2,8 @@ Often theres a need to have certificates that are signed by a public CA. Things 
 
 PingAccess v6 included a feature to generate KeyPairs and have them managed with the ACME protocol and the Let's Encrypt service. This capability makes PA a nice way to include a proxy to a configuration to enable trusted certificates in front of other services.
 
+**Note:** PA defaults to the LE Staging service - to not trip any Production rate limits. This can be overriden in the Environment.
+
 This Collection adds Sites and Applications for:
 * PD DirectoryAPI (`/directory`)
 * PF - Runtime (`/`)
@@ -16,6 +18,11 @@ In PF - the `PF_BASE_URL` is switched to `https://{{paVirtualHost}}`
 * [Optional] PingDirectory
 
 **Server Profile:** N/A
+
+**Use Case Variables**
+| Variable | Description | Default | Values |
+| -------- | ----------- | ------- | ------ |
+| `acmeServerName` | Name of ACME Server (PA uses Let's Encrypt) | Let's Encrypt Staging Server | `Let's Encrypt Staging Server` or `Let's Encrypt` |
  
 [Documentation](https://documenter.getpostman.com/view/1239082/SWT5jLpF)
 
