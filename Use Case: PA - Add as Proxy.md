@@ -19,6 +19,9 @@ In PF - the `PF_BASE_URL` is switched to `https://{{paVirtualHost}}`
 
 **Server Profile:** N/A
 
+**Environment Variables:**
+* [Postman: PingAccess](Postman:-PingAccess.md)
+
 **Use Case Variables**
 | Variable | Description | Default | Values |
 | -------- | ----------- | ------- | ------ |
