@@ -20,7 +20,7 @@ In PF - the `PF_BASE_URL` is switched to `https://{{paVirtualHost}}`
 **Server Profile:** N/A
 
 **Environment Variables:**
-* [Postman: PingAccess](Postman:-PingAccess.md)
+* [Postman: PingAccess](https://github.com/cprice-ping/Solution-Use-Cases/wiki/Postman:-PingAccess)
 
 **Use Case Variables**
 | Variable | Description | Default | Values |
