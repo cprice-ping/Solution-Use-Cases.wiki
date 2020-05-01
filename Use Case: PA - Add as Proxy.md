@@ -7,7 +7,7 @@ PingAccess v6 included a feature to generate KeyPairs and have them managed with
 This Collection adds Sites and Applications for:
 * PD DirectoryAPI (`/directory`)
 * PF - Runtime (`/`)
-* PF - Admin (`//pingfederate`)
+* PF - Admin (`/pingfederate`)
 
 In PF - the `PF_BASE_URL` is switched to `https://{{paVirtualHost}}`
 
