@@ -13,9 +13,9 @@ In PF - the `PF_BASE_URL` is switched to `https://{{paVirtualHost}}`
 
 ### Pre-Requisites
 **Software:**
-* PingAccess 6+
-* [Optional] PingFederate
-* [Optional] PingDirectory
+* PingAccess 6.0+
+* [Optional] PingFederate 9.3+
+* [Optional] PingDirectory 8.0+
 
 **Server Profile:** N/A
 
